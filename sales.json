@@ -11,6 +11,16 @@
             ],
     "sales":  [
                   {
+                      "round":  "encore1211",
+                      "title":  "IAMI 연말 앵콜",
+                      "sub":  "교구 PPT · 후자료 · 원데이클래스 · 실물 교구 · 남녀 세트 특가",
+                      "start":  "2026-12-11T12:00",
+                      "end":  "2026-12-25T23:59",
+                      "url":  "https://iamibranding.com/encore/",
+                      "public":  true,
+                      "popup":  true
+                  },
+                  {
                       "round":  "bw1118",
                       "title":  "IAMI BLACK WEEK",
                       "sub":  "교구 PPT · 후자료 · 자료 구독 · 원데이클래스 · 날마다 오늘의 특별가",
